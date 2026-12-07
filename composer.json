@@ -1,0 +1,15 @@
+{
+    "name": "tacha/les-enfants-des-portails",
+    "description": "Application auteur de livres pour adolescents",
+    "autoload": {
+        "psr-4": {
+            "Tacha\\LesEnfantsDesPortails\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Natacha DENIEUL"
+        }
+    ]
+
+}
