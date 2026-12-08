@@ -3,14 +3,18 @@
     $title = "Accueil Les Enfants des Portails";
     require __DIR__ . '/partials/head.php';
 ?>
+
+<body>
 <!--Contenu du header-->
 <?php
     require __DIR__ . '/partials/header.php';
 ?>
-<body>
+
+<main>
 <h1>Les Enfants des Portails</h1>
     
 
 
-
+</main>
 </body>
+</html>
