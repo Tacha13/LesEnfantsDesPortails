@@ -38,19 +38,19 @@ Mail :
 
 Veuillez suivre les étapes ci-dessous pour installer le projet en local :
 
-1. Prérequis : Git installé, Docker Desktop installé et ouvert, terminal ou Visual Studio.
+1. Prérequis : Git installé, Docker Desktop installé et ouvert, terminal ou Visual Studio Code.
 
 2. Créer un dossier en local par exemple : lesenfantsdesportails
 
 3. Sélectionner le dossier créé et choisir ouvrir avec Visual Studio Code
 
-2.  Cloner le projet
+4.  Cloner le projet
 
 Dans le terminal de Visual Studio Code, taper la ligne de commande ci-dessous :
 
-```git clone https://github.com/Tacha13/LesEnfantsDesPortails.```
+```git clone https://github.com/Tacha13/LesEnfantsDesPortails .```
 
-3. Se positionner sur le dossier projet
+5. Se positionner sur le dossier projet
 
 ```cd LesEnfantsDesPortails```
 
@@ -85,9 +85,6 @@ Attention : tous les mots de passe sont obligatoires.
 - Indiquer les identifiants renseignés dans le fichier .env.docker MARIADB_USER et MARIADB_PASSWORD
 
 ### Repartir de zéro (base de données)
-
-```docker compose down -v ```
-Cela efface également les données des bases MariaDB et MongoDB.
 
 ```docker compose down -v```
 ```docker compose up --build```
