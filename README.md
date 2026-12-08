@@ -50,10 +50,6 @@ Dans le terminal de Visual Studio Code, taper la ligne de commande ci-dessous :
 
 ```git clone https://github.com/Tacha13/LesEnfantsDesPortails .```
 
-5. Se positionner sur le dossier projet
-
-```cd LesEnfantsDesPortails```
-
 ### Installation .env.docker
 
 Copier .env.example et le nommer .env.docker
@@ -85,6 +81,8 @@ Attention : tous les mots de passe sont obligatoires.
 - Indiquer les identifiants renseignés dans le fichier .env.docker MARIADB_USER et MARIADB_PASSWORD
 
 ### Repartir de zéro (base de données)
+
+Attention : cela efface toutes les données des bases MariaDB et MongoDB
 
 ```docker compose down -v```
 ```docker compose up --build```
