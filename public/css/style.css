@@ -59,8 +59,7 @@ ul.navbar-nav {
     border: none;
 }
 
-.fa-solid {
+.navbar-toggler i{
     color: var(--secondary);
-    border-color: var(--secondary);
     font-size: 40px;
 }

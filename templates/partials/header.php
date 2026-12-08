@@ -4,7 +4,7 @@
             <i class="fa-solid fa-bars" aria-hidden="true"></i>    
             </button>
             <a class="navbar-brand m-auto m-lg-0" href="/?page=accueil">
-                <img class="logo" src="/images/logo_lep_dore_transparent2.png" alt="Logo Les Enfants des Portails - Accueil" width="256" height="85">
+                <img class="logo" src="/images/logo_lep_dore_transparent.png" alt="Logo Les Enfants des Portails - Accueil" width="256" height="85">
             </a>         
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav">
