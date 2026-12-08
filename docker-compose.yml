@@ -15,8 +15,8 @@ services:
     env_file: .env.docker
     volumes:
       - db_data:/var/lib/mysql
-      #- ./database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
-      #- ./database/donnees.sql:/docker-entrypoint-initdb.d/02-donnees.sql
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+      - ./database/donnees.sql:/docker-entrypoint-initdb.d/02-donnees.sql
   
   mongodb:
     image: mongo:8.0
