@@ -1,0 +1,11 @@
+#bibliothèque Composer (recréées avec composer install)
+/vendor/
+# Fichiers d'environnement (secrets), sauf le modèle
+.env*
+!.env.example
+#paramétrage et exetnsion de mon VSC
+.vscode/ 
+#copie des images pour traitements rapides propres à windows local
+Thumbs.db 
+#fichier windows ne concerne pas le projet
+desktop.ini 
