@@ -30,9 +30,6 @@ body {
 
 .navbar-collapse {
     justify-content: center;
-    list-style: none;
-	display: flex;
-    margin-right: 40px;
 }
 
 .nav-link {
@@ -56,4 +53,14 @@ ul.navbar-nav {
     justify-content: space-between;
     gap: 40px;
     
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.fa-solid {
+    color: var(--secondary);
+    border-color: var(--secondary);
+    font-size: 40px;
 }
