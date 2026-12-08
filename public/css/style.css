@@ -1,0 +1,59 @@
+/*Réinitialisation des marges */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*PARAMETRAGES GENERAUX*/
+:root {
+    --primary: #1F2A44;
+    --secondary: #E0B871;
+    --accent: #D9822B;
+    --bg: #F5EEDC;
+    --text: #2B2118;
+}
+
+html {
+    width: 100%;
+}
+
+body {
+    background-color: var(--bg);
+}
+
+/*NAVBAR*/
+
+.navbar {
+    background: var(--primary);
+}
+
+.navbar-collapse {
+    justify-content: center;
+    list-style: none;
+	display: flex;
+    margin-right: 40px;
+}
+
+.nav-link {
+    font-family: lato, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--secondary);
+    border: 1px solid;
+    border-color: var(--primary) transparent;
+    cursor: pointer;
+}
+
+.nav-link:hover, .nav-link:focus-visible {
+    border: 0.5px solid;
+    border-color: #E0B8711A;
+    color: var(--secondary);
+    border-radius: 8px;
+    box-shadow:  2px 2px 12px var(--secondary);
+}
+ul.navbar-nav {
+    justify-content: space-between;
+    gap: 40px;
+    
+}
