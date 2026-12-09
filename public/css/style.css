@@ -20,7 +20,24 @@ html {
 
 body {
     background-color: var(--bg);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
+
+main {
+    flex-grow: 1;
+}
+
+[class*="title"] {
+    font-family: Cinzel, sans-serif;
+    color: var(--secondary);
+}
+
+p {
+    font-family: lato, sans-serif;
+}
+
 
 /*NAVBAR*/
 
@@ -32,6 +49,7 @@ body {
     justify-content: center;
 }
 
+
 .nav-link {
     font-family: lato, sans-serif;
     font-size: 20px;
@@ -42,24 +60,96 @@ body {
     cursor: pointer;
 }
 
-.nav-link:hover, .nav-link:focus-visible {
-    border: 0.5px solid;
-    border-color: #E0B8711A;
-    color: var(--secondary);
-    border-radius: 8px;
-    box-shadow:  2px 2px 12px var(--secondary);
-}
+
 ul.navbar-nav {
     justify-content: space-between;
     gap: 40px;
     
 }
 
-.navbar-toggler {
+.navbar-toggler, .navbar-toggler:focus {
+    box-shadow: 2px 2px 12px transparent;
     border: none;
+    text-decoration: none;
 }
 
 .navbar-toggler i{
     color: var(--secondary);
     font-size: 40px;
+}
+
+/*FOOTER*/
+
+footer {
+    background-color: var(--primary);
+    width: 100%;
+
+}
+
+.footer-title {
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.footer-link {
+    text-decoration: none;
+    color: var(--secondary);
+    font-family: lato, sans-serif;
+    border: 1px solid;
+    border-color: var(--primary) transparent;
+    cursor: pointer;
+    margin: 10px auto;
+    font-size: 16px;
+    margin: 5px;
+    padding: 5px;
+}
+
+.footer-contact, .footer-mentions {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    max-width: 800px;
+    margin: 10px auto;
+}
+
+
+.divider {
+    display: flex;
+    border-bottom: 2px solid;
+    border-color: var(--secondary);
+    margin: 5px 40px;
+}
+
+.footer-mentions a {
+    font-size: 14px;
+    margin: 5px;
+    padding: 5px;
+}
+
+.footer-copyright {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    color: var(--secondary);
+    font-size: 1rem;
+    max-width: 800px;
+    margin: 5px auto;
+}
+
+.footer-copyright p {
+    font-size: 12px;
+    margin: 5px;
+}
+
+
+
+
+/*FOCUS, HOVER COMMUNS*/
+.nav-link:hover, .nav-link:focus-visible, .footer-link:focus-visible, .footer-link:hover, .navbar-brand:hover, .navbar-brand:focus, .navbar-brand:focus-visible, .navbar-toggler:focus-visible{
+    border: 0.5px solid;
+    border-color: #E0B8711A;
+    color: var(--secondary);
+    border-radius: 8px;
+    box-shadow:  2px 2px 12px var(--secondary);
+    outline: transparent;
 }
