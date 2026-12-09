@@ -83,12 +83,15 @@ ul.navbar-nav {
 footer {
     background-color: var(--primary);
     width: 100%;
-
 }
 
-.footer-title {
-    font-size: 1.5rem;
+.footer-titre p {
     text-align: center;
+    color: var(--secondary);
+    font-size: 22px;
+    font-weight: bold;
+    font-family: cinzel, sans-serif;
+
 }
 
 .footer-link {
@@ -100,7 +103,6 @@ footer {
     cursor: pointer;
     margin: 10px auto;
     font-size: 16px;
-    margin: 5px;
     padding: 5px;
 }
 
@@ -110,6 +112,7 @@ footer {
     justify-content: space-around;
     max-width: 800px;
     margin: 10px auto;
+    padding: 0;
 }
 
 
@@ -145,7 +148,7 @@ footer {
 
 
 /*FOCUS, HOVER COMMUNS*/
-.nav-link:hover, .nav-link:focus-visible, .footer-link:focus-visible, .footer-link:hover, .navbar-brand:hover, .navbar-brand:focus, .navbar-brand:focus-visible, .navbar-toggler:focus-visible{
+.nav-link:hover, .nav-link:focus-visible, .footer-link:focus-visible, .footer-link:hover, .navbar-brand:hover, .navbar-brand:focus-visible, .navbar-toggler:focus-visible{
     border: 0.5px solid;
     border-color: #E0B8711A;
     color: var(--secondary);
