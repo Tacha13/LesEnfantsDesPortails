@@ -12,6 +12,7 @@
     --accent: #D9822B;
     --bg: #F5EEDC;
     --text: #2B2118;
+    --textFondClair: #9A7B2F;
 }
 
 html {
@@ -155,4 +156,12 @@ footer {
     border-radius: 8px;
     box-shadow:  2px 2px 12px var(--secondary);
     outline: transparent;
+}
+
+
+/*Page d'erreur*/
+/*404.php*/
+.titleErreurPage {
+    text-align: center;
+    color: var(--textFondClair);
 }
