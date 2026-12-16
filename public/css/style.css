@@ -33,6 +33,7 @@ main {
 [class*="title"] {
     font-family: Cinzel, sans-serif;
     color: var(--secondary);
+    text-align: center;
 }
 
 p {
@@ -114,6 +115,8 @@ footer {
     max-width: 800px;
     margin: 10px auto;
     padding: 0;
+    list-style: none;
+
 }
 
 
@@ -158,6 +161,144 @@ footer {
     outline: transparent;
 }
 
+
+
+/*ACCUEIL*/
+
+.accueil-portail {
+    background-color: var(--primary);
+    padding-bottom: 1rem;
+}
+
+.accueil-title {
+    font-size: 28px;
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.accueil-saga {
+    display: flex;
+    flex-direction: column;
+        align-items: center;
+
+}
+
+.saga-title {
+    text-align: center;
+    margin-top: 1rem;
+    color: var(--textFondClair);
+}
+
+.separateur {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 8px;
+  color: var(--textFondClair);
+  padding: 12px 0;
+}
+
+.separateur span {
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.separateur::before,
+.separateur::after {
+  content: "";
+  flex: 1;
+  max-width: 100px;
+  height: 2px;
+  background: currentColor;
+}
+
+.portail-credits {
+    text-decoration: none;
+    color: var(--bg);
+    font-size: 12px;
+    text-align: center;
+}
+
+.saga-img {
+    padding: 1.5rem;
+}
+
+.badge {
+    color: var(--secondary);
+    border: 1px solid #1F2A44;
+    background: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.badge p{
+    text-align: center;
+}
+
+.title-saga {
+    color: var(--primary);
+    text-align: center;
+}
+
+.title-saga h3{
+    font-size: 20px;
+}
+
+.saga-tome {
+    font-size: 16px;
+}
+
+.saga-sortie {
+    font-size: 14px;
+}
+
+.decouvrir {
+    color: var(--secondary);
+    border: 1px solid #1F2A44;
+    border-radius: 8px;
+    background: var(--primary);
+    margin-bottom: 1rem;
+    padding: 14px 24    px;
+}
+
+.decouvrir a{
+    text-decoration: none;
+    font-size: 1rem;
+    color: var(--secondary);
+}
+
+.accueil-univers {
+    background-color: var(--primary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.univers-title h2{
+    font-size: 24px;
+    padding: 40px 20px 0 20px;
+}
+
+.accueil-univers p{
+    color: var(--bg);
+    font-size: 16px;
+}
+
+.univers-statut p{
+    padding: 16px 0;
+    font-size: 14px;
+    color: var(--secondary);
+}
+
+
+.univers-text p{
+    text-align: center;
+    font-size: 14px;
+    padding: 16px 20px 40px 20px;
+}
 
 /*Page d'erreur*/
 /*404.php*/
