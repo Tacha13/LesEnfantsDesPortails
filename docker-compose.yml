@@ -5,7 +5,6 @@ services:
       - "8090:80"
     volumes:
       - ./:/var/www/html
-      - ./.env.docker:/var/www/html/.env
     depends_on:
       - db
       - mongodb

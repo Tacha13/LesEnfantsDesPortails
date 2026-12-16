@@ -10,6 +10,8 @@
         {
             "name": "Natacha DENIEUL"
         }
-    ]
-
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.8"
+    }
 }
