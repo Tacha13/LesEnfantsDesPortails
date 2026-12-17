@@ -64,7 +64,10 @@
     <p>Explore l'univers sans risque de spoilers.</p>
 
     <div class="accueil-boussole">
-        <img src="/images/Boussole.svg" alt="image d'une boussole">
+        <picture>
+            <source srcset="/images/boussoleDesktop.svg" media="(min-width: 576px)"> 
+            <img src="/images/Boussole.svg" alt="image d'une boussole">
+        </picture>    
     </div>
     
     <div class="list-niveau">

@@ -401,6 +401,31 @@ footer {
     appearance: none;
 }
 
+@media (min-width: 768px) {
+
+.accueil-univers {
+    display: grid;
+    grid-template-columns: min-content fit-content(590px);
+    justify-content: center;
+} 
+
+.univers-title, .accueil-univers p, .list-niveau, .univers-text {
+    grid-column: 2;
+}
+
+.univers-title h2, .accueil-univers p, .progression, .list-niveau select, .univers-text p{
+    text-align: start;
+
+}
+
+.accueil-boussole {
+    grid-column: 1;
+    grid-row: 1/5;
+}
+
+
+}
+
 /*Actualités*/
 
 .accueil-actualite {
