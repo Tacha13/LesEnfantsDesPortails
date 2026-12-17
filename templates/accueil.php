@@ -16,7 +16,10 @@
 
 <section class="accueil-portail">
     <div class="accueil-image">
-        <img class="img-fluid" src="/images/HeroPortailAccueil.webp" alt="Image de la bibilothèque avec un halo de lumière" width="390" height="292">
+        <picture>
+            <source srcset="/images/HeroPortailDesktop.webp" media="(min-width: 576px)"> 
+            <img class="img-fluid" src="/images/HeroPortailAccueil.webp" alt="Image de la bibilothèque avec un halo de lumière" width="390" height="292">
+        </picture>
     </div>   
 
     <h1 class="accueil-title">Oseras-tu franchir le portail ?</h1>
