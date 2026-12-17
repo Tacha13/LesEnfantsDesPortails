@@ -36,19 +36,23 @@
     <div class="separateur">
         <span></span>
     </div>
-    <div class="saga-img">
-        <img src="/images/LesEnfantsdesPortails.webp" alt="couverture du livre les enfants des portails" width="190" height="272">
-    </div>
-    <div class="statut">
-        <p class="mb-0">A paraître</p>
-    </div>
-    <div class="title-saga">
-        <h3>Le pacte d'enfance</h3>
-        <p class="saga-tome">Tome 1 · Dès 13 ans</p>
-        <p class="saga-sortie">Sortie : janvier 2027</p>
-    </div>
-    <div class="decouvrir">
-        <a class="decouvrir-link" href="#">Découvrir</a>
+    <div class="saga">
+        <div class="saga-img">
+            <img src="/images/LesEnfantsdesPortails.webp" alt="couverture du livre les enfants des portails" width="190" height="272">
+        </div>
+        <div class="saga-inner">
+            <div class="statut">
+                <p class="mb-0">À paraître</p>
+            </div>
+            <div class="title-saga">
+                <h3>Le Pacte d'enfance</h3>
+                <p class="saga-tome">Tome 1 · Dès 13 ans</p>
+                <p class="saga-sortie">Sortie : janvier 2027</p>
+            </div>
+            <div class="decouvrir">
+                <a class="decouvrir-link" href="#">Découvrir</a>
+            </div>
+        </div>
     </div>
 </section>
 

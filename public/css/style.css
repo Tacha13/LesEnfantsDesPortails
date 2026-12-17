@@ -187,13 +187,12 @@ footer {
     margin-top: 1.5rem;
 }
 
+/*Saga*/
 .accueil-saga {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
-
-/*Saga*/
 
 .saga-infos {
     text-align: center;
@@ -234,6 +233,11 @@ footer {
     text-decoration: none;
     color: var(--bg);
     font-size: 12px;
+    text-align: center;
+}
+
+.saga {
+    flex-direction: column;
     text-align: center;
 }
 
@@ -287,6 +291,67 @@ footer {
     background: var(--primary);
     padding: 14px 24px;
     display: inline-block;
+}
+
+
+@media (min-width: 768px) {
+
+.saga-infos {
+    margin-top: 3rem;
+}
+
+.separateur::before,
+.separateur::after {
+    max-width: 150px;
+}
+
+.saga {
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.saga-img {
+    padding-right: 34px
+}
+
+.saga-img img{
+    width: 208px;
+    height: 300px;
+    transform: rotate(+2deg);
+    box-shadow: 
+      0 18px 30px -8px rgba(43, 33, 24, 0.35),
+      8px 10px 0px rgba(43, 33, 24, 0.25);
+}
+
+.saga-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 60px 30px;
+    
+}
+
+.title-saga {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.statut {
+    max-width: 90px;
+    max-height: 30px;
+}
+
+.saga-tome {
+    color: var(--text);
+
+}
+
+.saga-sortie {
+    color: var(--text);
+    font-size: 16px;
+}
 }
 
 /*Univers*/
