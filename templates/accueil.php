@@ -18,7 +18,7 @@
     <div class="accueil-image">
         <picture>
             <source srcset="/images/HeroPortailDesktop.webp" media="(min-width: 576px)"> 
-            <img class="img-fluid" src="/images/HeroPortailAccueil.webp" alt="Image de la bibilothèque avec un halo de lumière" width="390" height="292">
+            <img class="img-fluid" src="/images/HeroPortailAccueil.webp" alt="Image de la bibliothèque avec un halo de lumière" width="390" height="292" fetchpriority="high">
         </picture>
     </div>   
 
@@ -127,7 +127,7 @@
             <button class="btn sinscrire-link" type="submit">S'inscrire</button>
         </div>
     </form>
-    <p class="mb-0 news-rgpd">Tu as moins de 15 ans ? Demande l'accord de tes parents. Désinscription en un clic. <a href="#"> Voir notre politique de confidentialité.</a></p>
+    <p class="mb-0 news-rgpd">Tu as moins de 15 ans ? Demande l'accord de tes parents. Désinscription en un clic. <a href="/?page=confidentialite"> Voir notre politique de confidentialité.</a></p>
 </section>
     
 

@@ -150,7 +150,12 @@ footer {
 }
 
 
-
+/*FOCUS, HOVER COMMUNS AU REPOS*/
+.nav-link, .footer-link, .navbar-brand, .navbar-toggler, .decouvrir-link, .decouvrir-actu-link {
+    border: 0.5px solid;
+    border-radius: 8px;
+    border-color: transparent;
+}
 
 /*FOCUS, HOVER COMMUNS*/
 .nav-link:hover, .nav-link:focus-visible, .footer-link:focus-visible, .footer-link:hover, .navbar-brand:hover, .navbar-brand:focus-visible, .navbar-toggler:focus-visible, .decouvrir-link:hover, .decouvrir-link:focus, .decouvrir-actu-link:hover, .decouvrir-actu-link:focus-visible{
@@ -159,6 +164,10 @@ footer {
     border-radius: 8px;
     box-shadow:  2px 2px 12px var(--secondary);
     outline: transparent;
+}
+
+.nav-link:hover, .nav-link:focus {
+    color: var(--secondary);
 }
 
 
@@ -247,7 +256,7 @@ footer {
 
 .statut {
     color: var(--secondary);
-    border: 1px solid #1F2A44;
+    border: 1px solid var(--secondary);
     background: var(--primary);
     margin-bottom: 1rem;
     border-radius: 4px;
@@ -286,7 +295,7 @@ footer {
     text-decoration: none;
     font-size: 1rem;
     color: var(--secondary);
-    border: 1px solid #1F2A44;
+    border: 1px solid var(--secondary);
     border-radius: 8px;
     background: var(--primary);
     padding: 14px 24px;
@@ -555,7 +564,7 @@ footer {
 .accueil-actualite .statut p{
     font-size: 16px;
     font-weight: bold;
-    color: var(--textFondClair);
+    color: var(--primary);
     text-align: center;
 }
 
@@ -634,7 +643,7 @@ footer {
     text-decoration: none;
     font-size: 18px;
     color: var(--secondary);
-    border: 1px solid #1F2A44;
+    border: 1px solid var(--secondary);
     border-radius: 8px;
     background: var(--primary);
     padding: 14px 24px;
