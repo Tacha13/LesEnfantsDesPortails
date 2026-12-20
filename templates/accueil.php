@@ -16,7 +16,10 @@
 
 <section class="accueil-portail">
     <div class="accueil-image">
-        <img class="img-fluid" src="/images/HeroPortailAccueil.webp" alt="Image de la bibilothèque avec un halo de lumière" width="390" height="292">
+        <picture>
+            <source srcset="/images/HeroPortailDesktop.webp" media="(min-width: 576px)"> 
+            <img class="img-fluid" src="/images/HeroPortailAccueil.webp" alt="Image de la bibliothèque avec un halo de lumière" width="390" height="292" fetchpriority="high">
+        </picture>
     </div>   
 
     <h1 class="accueil-title">Oseras-tu franchir le portail ?</h1>
@@ -33,19 +36,23 @@
     <div class="separateur">
         <span></span>
     </div>
-    <div class="saga-img">
-        <img src="/images/LesEnfantsdesPortails.webp" alt="couverture du livre les enfants des portails" width="190" height="272">
-    </div>
-    <div class="statut">
-        <p class="mb-0">A paraître</p>
-    </div>
-    <div class="title-saga">
-        <h3>Le pacte d'enfance</h3>
-        <p class="saga-tome">Tome 1 · Dès 13 ans</p>
-        <p class="saga-sortie">Sortie : janvier 2027</p>
-    </div>
-    <div class="decouvrir">
-        <a class="decouvrir-link" href="#">Découvrir</a>
+    <div class="saga">
+        <div class="saga-img">
+            <img src="/images/LesEnfantsdesPortails.webp" alt="couverture du livre les enfants des portails" width="190" height="272">
+        </div>
+        <div class="saga-inner">
+            <div class="statut">
+                <p class="mb-0">À paraître</p>
+            </div>
+            <div class="title-saga">
+                <h3>Le Pacte d'enfance</h3>
+                <p class="saga-tome">Tome 1 · Dès 13 ans</p>
+                <p class="saga-sortie">Sortie : janvier 2027</p>
+            </div>
+            <div class="decouvrir">
+                <a class="decouvrir-link" href="#">Découvrir</a>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -57,7 +64,10 @@
     <p>Explore l'univers sans risque de spoilers.</p>
 
     <div class="accueil-boussole">
-        <img src="/images/Boussole.svg" alt="image d'une boussole">
+        <picture>
+            <source srcset="/images/boussoleDesktop.svg" media="(min-width: 576px)"> 
+            <img src="/images/Boussole.svg" alt="image d'une boussole">
+        </picture>    
     </div>
     
     <div class="list-niveau">
@@ -82,7 +92,12 @@
         <h2>Les dernières nouvelles du portail</h2>
     </div>
     <div class="actu">
-        <img class="img-fluid" src="/images/ImageActu.webp" alt="Image d'un journal">
+        <div class="enveloppe">
+            <picture>
+                <source srcset="/images/lettreSceau.svg" media="(min-width: 576px)"> 
+                <img class="img-fluid" src="/images/ImageActu.webp" alt="Image d'un journal">
+            </picture>
+        </div>
         <div class="statut">
         <p class="mb-0">Lancement</p>
         </div>
@@ -104,7 +119,7 @@
     <p class="mb-0 news-text">Les nouveautés de la saga directement dans ta boîte mail.</p>
 <!--action retiré suite erreur  W3C à remettre quand la route et la page seront créées action="" -->
     <form method="POST" class="news-form">
-        <div class="mb-3 news-email">
+        <div class="news-email">
             <label for="emailInput" class="form-label visually-hidden">Adresse email</label>
             <input type="email" class="form-control" id="emailInput" placeholder="Ton adresse e-mail" name="email" autocomplete="email" required>
         </div>
@@ -112,7 +127,7 @@
             <button class="btn sinscrire-link" type="submit">S'inscrire</button>
         </div>
     </form>
-    <p class="mb-0 news-rgpd">Tu as moins de 15 ans ? Demande l'accord de tes parents. Désinscription en un clic. <a href="#"> Voir notre politique de confidentialité.</a></p>
+    <p class="mb-0 news-rgpd">Tu as moins de 15 ans ? Demande l'accord de tes parents. Désinscription en un clic. <a href="/?page=confidentialite"> Voir notre politique de confidentialité.</a></p>
 </section>
     
 
