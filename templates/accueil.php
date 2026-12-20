@@ -92,7 +92,12 @@
         <h2>Les dernières nouvelles du portail</h2>
     </div>
     <div class="actu">
-        <img class="img-fluid" src="/images/ImageActu.webp" alt="Image d'un journal">
+        <div class="enveloppe">
+            <picture>
+                <source srcset="/images/lettreSceau.svg" media="(min-width: 576px)"> 
+                <img class="img-fluid" src="/images/ImageActu.webp" alt="Image d'un journal">
+            </picture>
+        </div>
         <div class="statut">
         <p class="mb-0">Lancement</p>
         </div>
@@ -114,7 +119,7 @@
     <p class="mb-0 news-text">Les nouveautés de la saga directement dans ta boîte mail.</p>
 <!--action retiré suite erreur  W3C à remettre quand la route et la page seront créées action="" -->
     <form method="POST" class="news-form">
-        <div class="mb-3 news-email">
+        <div class="news-email">
             <label for="emailInput" class="form-label visually-hidden">Adresse email</label>
             <input type="email" class="form-control" id="emailInput" placeholder="Ton adresse e-mail" name="email" autocomplete="email" required>
         </div>
