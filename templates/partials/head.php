@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Découvre Les Enfants des Portails, la saga fantastique de Yann Denieul : le tome 1, Le Pacte d'enfance, et un univers à explorer sans spoilers.">
+    <meta name="description" content="<?= htmlspecialchars($description ?? "Découvre Les Enfants des Portails, la saga fantastique de Yann Denieul : le tome 1, Le Pacte d'enfance, et un univers à explorer sans spoilers.") ?>">
     <title><?= htmlspecialchars($title ?? 'Les Enfants des Portails') ?></title>
     <link rel="icon" href="/images/logoBoussole.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">

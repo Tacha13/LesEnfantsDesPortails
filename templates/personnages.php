@@ -1,6 +1,7 @@
 <!--Contenu du head-->
 <?php
     $title = "Les personnages";
+    $description = "les personnages de la saga";
     require __DIR__ . '/partials/head.php';
 ?>
 
