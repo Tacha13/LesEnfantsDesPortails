@@ -33,20 +33,20 @@
 
 <section>
     <?php foreach ($persos as $perso): ?>
-    <div class="col personnages d-md-none">
+    <div class="col personnages">
         <div class="card card-perso h-100">
-            <hr class="mt-0">
                 <div class="perso-inner">
                     <div class="img-perso">
                         <img src="/images/Clara.webp" alt="Photo de Clara" width="132" height="160">
                     </div>
                     <div>
-                        <p><?= htmlspecialchars($perso['nom_perso']) ?></p>
-                        <p><?= htmlspecialchars($perso['prenom_perso']) ?></p>
+                        <p><?= htmlspecialchars($perso['nom_perso'] ?? '') ?></p>
+                        <p><?= htmlspecialchars($perso['prenom_perso'] ?? '') ?></p>
                     </div>
                     <div>
                         <a href="#">Voir le détail</a>
                     </div>
+                </div>
         </div>
     </div>
     <?php endforeach ?>
