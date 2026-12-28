@@ -18,11 +18,12 @@
 ?>
 
 <main>
-<h1 class="titlePersonnages">Les personnages de la Saga</h1>
     
-<section>
-    <div>
-        <a href="#">Tous</a>
+<section class="tri-personnages">
+    <h1 class="titlePersonnages">Les personnages</h1>
+
+    <div class="filter-personnages">
+        <a href="#" class="actif">Tous</a>
         <a href="#">Groupe immédiat</a>
         <a href="#">Famille</a>
         <a href="#">Secondaires</a>

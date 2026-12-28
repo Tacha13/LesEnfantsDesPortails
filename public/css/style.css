@@ -170,6 +170,13 @@ footer {
     color: var(--secondary);
 }
 
+/*FOCUS HOVER PERSONNAGES*/
+.tri-personnages a:hover, .tri-personnages a:focus-visible {
+    background-color: var(--secondary);
+    color: var(--primary);
+    outline: transparent;
+}
+
 
 
 /*ACCUEIL*/
@@ -697,6 +704,52 @@ footer {
 .news-rgpd {
     font-size: 14px;
 }
+}
+
+
+/*PAGE LES PERSONNAGES*/
+
+.tri-personnages {
+    background-color: var(--primary);
+}
+
+.titlePersonnages {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.titlePersonnages::before,.titlePersonnages::after {
+    background-image: url(/images/separateur.svg);
+    content: '';
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 60px;
+    height: 12px;
+    justify-content: space-between;
+    margin: 0 26px;
+}
+
+.filter-personnages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 0;
+}
+
+.tri-personnages a {
+    text-decoration: none;
+    font-size: 14px;
+    border: 2px solid var(--secondary);
+    border-radius: 15px;
+    background-color: var(--primary);
+    color: var(--secondary);
+    padding: 10px;
+}
+
+.actif {
+    background-color: var(--secondary);
 }
 
 /*Page d'erreur*/
