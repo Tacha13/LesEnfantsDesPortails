@@ -18,16 +18,26 @@
 ?>
 
 <main>
-<h1 class="titlePersonnages">Les personnages de la Saga</h1>
     
-<section>
-    <div>
-        <a href="#">Tous</a>
+<section class="tri-personnages">
+    <h1 class="titlePersonnages">Les personnages</h1>
+
+    <div class="filter-personnages">
+        <a href="#" class="actif">Tous</a>
         <a href="#">Groupe immédiat</a>
         <a href="#">Famille</a>
         <a href="#">Secondaires</a>
         <a href="#">Collaborateurs</a>
         <a href="#">Réinitialiser</a>
+    </div>
+    <div class="form-perso">
+        <!--action retirée du form pour contrôle W3C en attendant action="" -->
+        <form method="GET">
+            <label for="searchPerson" class="visually-hidden">Rechercher un personnage</label>
+            <input type="search" name="searchPerso" id="searchPerson" placeholder="Rechercher un personnage ...">
+            <button type="submit"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><span class="visually-hidden">Rechercher</span></button>
+            
+        </form>
     </div>
 </section>
 
