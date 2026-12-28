@@ -30,6 +30,15 @@
         <a href="#">Collaborateurs</a>
         <a href="#">Réinitialiser</a>
     </div>
+    <div class="form-perso">
+        <!--action retirée du form pour contrôle W3C en attendant action="" -->
+        <form method="GET">
+            <label for="searchPerson" class="visually-hidden">Rechercher un personnage</label>
+            <input type="search" name="searchPerso" id="searchPerson" placeholder="Rechercher un personnage ...">
+            <button type="submit"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><span class="visually-hidden">Rechercher</span></button>
+            
+        </form>
+    </div>
 </section>
 
 <section>

@@ -170,10 +170,11 @@ footer {
     color: var(--secondary);
 }
 
+
+
 /*FOCUS HOVER PERSONNAGES*/
 .tri-personnages a:hover, .tri-personnages a:focus-visible {
-    background-color: var(--secondary);
-    color: var(--primary);
+    box-shadow:  2px 2px 12px var(--secondary);
     outline: transparent;
 }
 
@@ -745,11 +746,50 @@ footer {
     border-radius: 15px;
     background-color: var(--primary);
     color: var(--secondary);
+    font-weight: bold;
     padding: 10px;
 }
 
-.actif {
+.form-perso {
+    display: flex;
+    justify-content: center;
+    padding: 10px ;
+}
+
+.form-perso form{
+    display: flex;
+    background-color: var(--bg);
+    border: 1.5px solid var(--secondary);
+    border-radius: 15px;
+    width: 100%;
+}
+
+.form-perso form:focus-within {
+    box-shadow:  2px 2px 12px var(--secondary);
+
+}
+
+.form-perso input{
+    border: none;
+    background-color: transparent;
+    flex-grow: 1;
+    padding: 0 16px;
+}
+
+.form-perso input:focus{
+    outline: none;
+}
+
+.form-perso button{
+    border: none;
+    background-color: transparent;
+        padding: 0 16px;
+
+}
+
+.tri-personnages a.actif {
     background-color: var(--secondary);
+    color: var(--primary);
 }
 
 /*Page d'erreur*/
