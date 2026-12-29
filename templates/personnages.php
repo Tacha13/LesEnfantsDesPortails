@@ -41,26 +41,15 @@
     </div>
 </section>
 
-<section>
+<section class="liste-personnages">
     <?php foreach ($persos as $perso): ?>
-    <div class="col personnages">
-        <div class="card card-perso h-100">
-                <div class="perso-inner">
-                    <div class="img-perso">
-                        <img src="/images/Clara.webp" alt="Photo de Clara" width="132" height="160">
-                    </div>
-                    <div>
-                        <p><?= htmlspecialchars($perso['nom_perso'] ?? '') ?></p>
-                        <p><?= htmlspecialchars($perso['prenom_perso'] ?? '') ?></p>
-                    </div>
-                    <div>
-                        <a href="#">Voir le détail</a>
-                    </div>
-                </div>
-        </div>
-    </div>
+    <article class="personnages">
+        <img src="/images/Clara.webp" alt="Photo de Clara" width="132" height="160">
+        <h2><?= htmlspecialchars($perso['nom_perso'] ?? '') ?></h2>
+        <p><?= htmlspecialchars($perso['prenom_perso'] ?? '') ?></p>
+        <a href="#">Voir le détail</a>
+    </article>
     <?php endforeach ?>
-
 </section>
 
 </main>

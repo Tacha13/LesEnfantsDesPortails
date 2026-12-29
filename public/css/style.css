@@ -727,7 +727,6 @@ footer {
     background-size: contain;
     width: 60px;
     height: 12px;
-    justify-content: space-between;
     margin: 0 26px;
 }
 
@@ -790,6 +789,29 @@ footer {
 .tri-personnages a.actif {
     background-color: var(--secondary);
     color: var(--primary);
+}
+
+.personnages {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.liste-personnages {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 10px ;
+
+}
+
+.personnages img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--secondary);
 }
 
 /*Page d'erreur*/
