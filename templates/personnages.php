@@ -44,7 +44,7 @@
 <section class="liste-personnages">
     <?php foreach ($persos as $perso): ?>
     <article class="personnages">
-        <img src="/images/Clara.webp" alt="Photo de Clara" width="132" height="160">
+        <img src="/images/Clara.webp" alt="Portrait de <?= htmlspecialchars($perso['prenom_perso'] ?? '') ?>" width="132" height="160">
         <h2 class="title-cardPerso"><?= htmlspecialchars($perso['nom_perso'] ?? '') ?></h2>
         <p class="mb-0"><?= htmlspecialchars($perso['prenom_perso'] ?? '') ?></p>
         <a href="#">Voir la fiche</a>

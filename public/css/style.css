@@ -159,7 +159,7 @@ footer {
 }
 
 /*FOCUS, HOVER COMMUNS*/
-.nav-link:hover, .nav-link:focus-visible, .footer-link:focus-visible, .footer-link:hover, .navbar-brand:hover, .navbar-brand:focus-visible, .navbar-toggler:focus-visible, .decouvrir-link:hover, .decouvrir-link:focus, .decouvrir-actu-link:hover, .decouvrir-actu-link:focus-visible, .personnages a:hover, .personnages a:focus, .personnages a:focus-visible{
+.nav-link:hover, .nav-link:focus-visible, .footer-link:focus-visible, .footer-link:hover, .navbar-brand:hover, .navbar-brand:focus-visible, .navbar-toggler:focus-visible, .decouvrir-link:hover, .decouvrir-link:focus-visible, .decouvrir-actu-link:hover, .decouvrir-actu-link:focus-visible, .personnages a:hover, .personnages a:focus-visible{
     border: 0.5px solid;
     border-color: #E0B8711A;
     border-radius: 8px;
