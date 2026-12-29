@@ -664,7 +664,7 @@ footer {
     align-items: center;
 }
 
-.titlePersonnages::before,.titlePersonnages::after, .title-perso::before, .title-perso::after {
+.titlePersonnages::before,.titlePersonnages::after {
     background-image: url(/images/separateur.svg);
     content: '';
     background-repeat: no-repeat;
@@ -785,6 +785,16 @@ footer {
 
 /*FICHE PERSONNAGE*/
 
+.title-perso::before, .title-perso::after {
+    background-image: url(/images/SeparateurFondClair.svg);
+    content: '';
+    background-repeat: no-repeat;
+    background-size: contain;
+    color: var(--textFondClair);
+    width: 60px;
+    height: 12px;
+    margin: 0 26px;
+}
 .title-perso {
     display: flex;
     align-items: center;
@@ -792,8 +802,68 @@ footer {
     color: var(--textFondClair);
 }
 
+.fiche-personnage {
+    display: flex;
+    flex-direction: column;
+}
+
+.perso {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .perso img{
     object-fit: cover;
+}
+
+.fiche-inner {
+    display: flex;
+    flex-direction: row;
+    gap: 180px;
+    padding: 10px 40px;
+}
+
+.perso-role, .perso-age, .perso-apparait {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--textFondClair);
+}
+
+.role-inner, .age-inner {
+    font-size: 17px;
+}
+
+.perso-tome {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    padding: 10px 40px;
+    margin-left: 20px
+}
+
+.tome {
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    background-color: var(--primary);
+    color: var(--secondary);
+    text-align: center;
+}
+
+.perso-citation {
+    display: flex;
+    border: 1px solid var(--secondary);
+    border-left: 3px solid var(--secondary);
+    border-radius: 0 4px 4px 0;
+    background-color: var(--bg);
+    width: 345px;
+    margin: 10px 20px;
+}
+
+.perso-citation p{
+    font-size: 18px;
+    color: var(--primary);
+    font-style: italic;
 }
 
 /*MEDIA QUERY 768PX*/
