@@ -13,6 +13,7 @@
     --bg: #F5EEDC;
     --text: #2B2118;
     --textFondClair: #9A7B2F;
+    --lienFondClair: #896713;
 }
 
 html {
@@ -37,7 +38,7 @@ main {
     font-weight: bold;
 }
 
-p {
+p, a {
     font-family: lato, sans-serif;
 }
 
@@ -158,7 +159,7 @@ footer {
 }
 
 /*FOCUS, HOVER COMMUNS*/
-.nav-link:hover, .nav-link:focus-visible, .footer-link:focus-visible, .footer-link:hover, .navbar-brand:hover, .navbar-brand:focus-visible, .navbar-toggler:focus-visible, .decouvrir-link:hover, .decouvrir-link:focus, .decouvrir-actu-link:hover, .decouvrir-actu-link:focus-visible{
+.nav-link:hover, .nav-link:focus-visible, .footer-link:focus-visible, .footer-link:hover, .navbar-brand:hover, .navbar-brand:focus-visible, .navbar-toggler:focus-visible, .decouvrir-link:hover, .decouvrir-link:focus, .decouvrir-actu-link:hover, .decouvrir-actu-link:focus-visible, .personnages a:hover, .personnages a:focus, .personnages a:focus-visible{
     border: 0.5px solid;
     border-color: #E0B8711A;
     border-radius: 8px;
@@ -812,6 +813,27 @@ footer {
     object-fit: cover;
     border-radius: 50%;
     border: 3px solid var(--secondary);
+    margin-bottom: 1rem;
+}
+
+.title-cardPerso {
+    font-size: 18px;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.personnages p{
+    font-size: 15px;
+    color: var(--text);
+}
+
+.personnages a{
+    text-decoration: none;
+    font-size: 14px;
+    color: var(--lienFondClair);
+    font-weight: bold;
+    padding: 12px 22px;
+    display: inline-block;
 }
 
 /*Page d'erreur*/

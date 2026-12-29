@@ -45,9 +45,9 @@
     <?php foreach ($persos as $perso): ?>
     <article class="personnages">
         <img src="/images/Clara.webp" alt="Photo de Clara" width="132" height="160">
-        <h2><?= htmlspecialchars($perso['nom_perso'] ?? '') ?></h2>
-        <p><?= htmlspecialchars($perso['prenom_perso'] ?? '') ?></p>
-        <a href="#">Voir le détail</a>
+        <h2 class="title-cardPerso"><?= htmlspecialchars($perso['nom_perso'] ?? '') ?></h2>
+        <p class="mb-0"><?= htmlspecialchars($perso['prenom_perso'] ?? '') ?></p>
+        <a href="#">Voir la fiche</a>
     </article>
     <?php endforeach ?>
 </section>
