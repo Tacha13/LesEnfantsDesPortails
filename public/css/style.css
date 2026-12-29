@@ -741,7 +741,7 @@ footer {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    max-width: 180px;
+    width: 175px;
 }
 
 .liste-personnages {
@@ -751,6 +751,7 @@ footer {
     gap: 10px;
     padding: 10px;
     max-width: 400px;
+    margin: 10px auto;
 }
 
 .personnages img{
@@ -841,7 +842,6 @@ footer {
 /*PERSONNAGES*/
 .liste-personnages {
     max-width: 800px;
-    margin: 10px auto;
 }
 }
 
