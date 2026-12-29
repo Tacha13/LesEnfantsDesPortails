@@ -27,7 +27,12 @@ class PersonnageController {
     {
         if (isset($_GET['id_perso'])) {
             $perso = $this->personnageRepository->findById((int)$_GET['id_perso']);
+                if ($perso === null) {
+                    $erreurId = new ErreurController();
+                    $erreurId->pageIntrouvable();
+                }else {
             require __DIR__ . '/../../templates/fiche_personnage.php';
+                }
 
         } else {
             header('location:/?page=personnages');
