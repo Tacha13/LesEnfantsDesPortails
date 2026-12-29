@@ -25,4 +25,21 @@ private Database $database;
         return $result;
     }
 
+    //SELECT qui renvoie les infos d'un personnage selon son id ou null
+    public function findById(int $id) : ?array 
+    {
+        $pdo = $this->database->getConnection();
+        $stmt = $pdo->prepare("SELECT id_perso, nom_perso, prenom_perso, role_perso, age_perso, citation_perso, presentation_perso FROM personnage WHERE id_perso = :id;");
+
+        $stmt->execute(
+            [
+            ':id' => $id
+            ]
+        );
+
+        $result = $stmt->fetch(PDO::FETCH_ASSOC);
+        return $result ?: null;
+        
+    }
+
 }

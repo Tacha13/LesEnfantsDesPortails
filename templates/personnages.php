@@ -47,7 +47,7 @@
         <img src="/images/Clara.webp" alt="Portrait de <?= htmlspecialchars($perso['prenom_perso'] ?? '') ?>" width="132" height="160">
         <h2 class="title-cardPerso"><?= htmlspecialchars($perso['nom_perso'] ?? '') ?></h2>
         <p class="mb-0"><?= htmlspecialchars($perso['prenom_perso'] ?? '') ?></p>
-        <a href="#">Voir la fiche</a>
+        <a href="/?page=fiche_personnage&id_perso=<?= htmlspecialchars($perso['id_perso'] ?? '')?>">Voir la fiche</a>
     </article>
     <?php endforeach ?>
 </section>

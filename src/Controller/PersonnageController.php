@@ -21,4 +21,18 @@ class PersonnageController {
 
         require __DIR__ . '/../../templates/personnages.php';
     }
+
+    //Fonction qui récupère les infos d'un personnage avec findById et renvoie à la page fiche_personnage    
+    public function showDetailPerso(): void 
+    {
+        if (isset($_GET['id_perso'])) {
+            $perso = $this->personnageRepository->findById((int)$_GET['id_perso']);
+            require __DIR__ . '/../../templates/fiche_personnage.php';
+
+        } else {
+            header('location:/?page=personnages');
+            exit;
+        }
+        
+    }
 }

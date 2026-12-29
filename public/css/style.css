@@ -664,7 +664,7 @@ footer {
     align-items: center;
 }
 
-.titlePersonnages::before,.titlePersonnages::after {
+.titlePersonnages::before,.titlePersonnages::after, .title-perso::before, .title-perso::after {
     background-image: url(/images/separateur.svg);
     content: '';
     background-repeat: no-repeat;
@@ -783,6 +783,18 @@ footer {
     display: inline-block;
 }
 
+/*FICHE PERSONNAGE*/
+
+.title-perso {
+    display: flex;
+    align-items: center;
+    font-size: 26px;
+    color: var(--textFondClair);
+}
+
+.perso img{
+    object-fit: cover;
+}
 
 /*MEDIA QUERY 768PX*/
 @media (min-width: 768px) {
