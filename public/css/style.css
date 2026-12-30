@@ -1005,6 +1005,8 @@ footer {
 
 .fiche-citation {
     margin: 30px 40px;
+    font-size: 20px;
+    padding: 40px;
 }
 
 .title-fiche {
@@ -1020,11 +1022,6 @@ footer {
 
 .fiche-value {
     font-size: 20px;
-}
-
-.fiche-citation {
-    font-size: 20px;
-    padding: 40px;
 }
 
 .title-presentation {

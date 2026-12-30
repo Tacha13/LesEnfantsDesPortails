@@ -5,7 +5,7 @@
 ?>
 <!--Contenu du head-->
 <?php
-    $title = htmlspecialchars($perso['prenomfiche-citation and_perso'] ?? '') ;
+    $title = htmlspecialchars($perso['prenom_perso'] ?? '') ;
     require __DIR__ . '/partials/head.php';
 ?>
 
