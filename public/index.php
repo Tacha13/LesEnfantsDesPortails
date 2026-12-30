@@ -1,5 +1,7 @@
 <?php 
 
+session_start();
+
 require_once __DIR__ . '/../vendor/autoload.php';
 
 use Tacha\LesEnfantsDesPortails\Database;
@@ -7,6 +9,7 @@ use Tacha\LesEnfantsDesPortails\Controller\AccueilController;
 use Tacha\LesEnfantsDesPortails\Controller\ErreurController;
 use Tacha\LesEnfantsDesPortails\Controller\PersonnageController;
 use Tacha\LesEnfantsDesPortails\Repository\PersonnageRepository;
+use Tacha\LesEnfantsDesPortails\Repository\CompteRepository;
 use Tacha\LesEnfantsDesPortails\Controller\ConnexionController;
 
 
@@ -18,7 +21,8 @@ $accueilController = new AccueilController();
 $personnageRepository = new PersonnageRepository($database);
 $personnageController = new PersonnageController($personnageRepository);
 $erreurController = new ErreurController();
-$connexionController = new ConnexionController();
+$compteRepository = new CompteRepository($database);
+$connexionController = new ConnexionController($compteRepository);
 
 
 $page = $_GET['page'] ?? 'accueil'; //prends page dans l'adresse, et si elle n'existe pas, prends 'accueil'
@@ -27,7 +31,8 @@ match ($page) {
     'accueil' => $accueilController->showAccueil(),
     'personnages' => $personnageController->showPersos(),
     'fiche_personnage' => $personnageController->showDetailPerso(),
-    'connexion' => $connexionController->showLogin(),
+    'connexion' => ($_SERVER['REQUEST_METHOD'] === 'POST') ?
+                    $connexionController->login() : $connexionController->showLogin(),
 
     default => $erreurController->pageIntrouvable()
 };

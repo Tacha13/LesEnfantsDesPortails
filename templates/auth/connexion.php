@@ -1,3 +1,4 @@
+<!--Page de connexion-->
 <!--Contenu du head-->
 <?php
     $title = "Connexion";
@@ -14,14 +15,13 @@
 
 <section>
     <div class="col connexion-form">
-        <form action="" method="POST">
+        <form action="/?page=connexion" method="POST">
             <div class="connexion-inner">
-                <legend class="legend-title">Connexion</legend>
-                <div>
+                <h1 class="legend-title">Connexion</h1>
                 <div>
                     <label for="EmailInput">Email</label>
                     <input id="EmailInput" name="email" type="email" required>
-                </div><br>
+                </div>
                 <div>
                     <label for="PasswordInput">Mot de passe</label>
                     <input id="PasswordInput" name="password" type="password" minlength="10" required>
