@@ -37,8 +37,8 @@
         <tr>
             <td><?= htmlspecialchars($listPersonnage['nom_perso'] ?? '') ?></td>
             <td><?= htmlspecialchars($listPersonnage['prenom_perso'] ?? '') ?></td>
-            <td><a href="/?page=menu_details&id=<?= ($listPersonnage['id_perso'])?>" class="admin-action-perso">Voir le personnage</a></td>
-            <td><a href="/?page=menu_update&id=<?= ($listPersonnage['id_perso'])?>" class="admin-action-perso">Modifier le personnage</a></td>
+            <td><a href="/?page=fiche_personnage&id_perso=<?= ($listPersonnage['id_perso'])?>" class="admin-action-perso">Voir le personnage</a></td>
+            <td><a href="/?page=perso_update&id_perso=<?= ($listPersonnage['id_perso'])?>" class="admin-action-perso">Modifier le personnage</a></td>
                 <td class="admin-delete-personnage">
                     <form action="/?page=delete_confirm" method="POST">
                         <input name="id" type="hidden" value="<?=  $listPersonnage['id_perso'] ?>">

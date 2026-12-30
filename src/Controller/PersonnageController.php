@@ -40,4 +40,37 @@ class PersonnageController {
         }
         
     }
+
+    //Fonction qui renvoie à la liste des personnages
+    public function showListPersonnages(): void 
+    {
+        $listPersonnages = $this->personnageRepository->findAllPerso();
+
+        require __DIR__ . '/../../templates/admin/liste_personnages.php';
+    }
+
+        //Fonction qui récupère les infos d'un personnage avec findById et renvoie à la page de modification du personnage  
+    public function showUpdatePerso(): void 
+    {
+        if (isset($_GET['id_perso'])) {
+            $perso = $this->personnageRepository->findById((int)$_GET['id_perso']);
+                if ($perso === null) {
+                    $erreurId = new ErreurController();
+                    $erreurId->pageIntrouvable();
+                }else {
+            require __DIR__ . '/../../templates/admin/personnage_update.php';
+                }
+
+        } else {
+            header('location:/?page=admin');
+            exit;
+        }
+        
+    }
+
+    public function updatePerso(): void 
+    {
+        
+    }
+
 }
