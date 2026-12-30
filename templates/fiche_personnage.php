@@ -5,7 +5,7 @@
 ?>
 <!--Contenu du head-->
 <?php
-    $title = htmlspecialchars($perso['prenom_perso'] ?? '') ;
+    $title = htmlspecialchars($perso['prenomfiche-citation and_perso'] ?? '') ;
     require __DIR__ . '/partials/head.php';
 ?>
 
@@ -18,42 +18,45 @@
 <main>
 <section class="fiche-personnage">
     <h1 class="title-fiche"><?= htmlspecialchars($perso['prenom_perso'] ?? '') ?> <?= htmlspecialchars($perso['nom_perso'] ?? '') ?></h1>
-
     <article class="fiche">
         <img src="/images/Clara.webp" alt="Portrait de <?= htmlspecialchars($perso['prenom_perso'] ?? '') ?>" width="260" height="290">
-        <div class="fiche-inner">
-            <div>
-                <p class="fiche-label">Rôle</p>
-                <p class="fiche-value"><?= htmlspecialchars($perso['role_perso'] ?? '') ?></p>
-            </div>
+            <div class="fiche-bloc">
 
-            <?php if ($perso['age_perso'] !== null): ?>
-            <div>
-                <p class="fiche-label">Âge</p>
-                <p class="fiche-value"><?= htmlspecialchars($perso['age_perso'] ?? '') ?></p>
-            </div>
-        <?php endif ?>
-        </div>
-                
-        <?php if ($perso['lien_perso'] !== null): ?>
-            <div class="fiche-lien">
-                <p class="fiche-label">Lien</p>
-                <p class="fiche-value"><?= htmlspecialchars($perso['lien_perso'] ?? '') ?></p>
-            </div>
-        <?php endif ?>   
+                <div class="fiche-inner">
+                    <div>
+                        <p class="fiche-label">Rôle</p>
+                        <p class="fiche-value"><?= htmlspecialchars($perso['role_perso'] ?? '') ?></p>
+                    </div>
 
-        <div class="fiche-bloc-tome">
-            <p class="fiche-label">Apparaît dans</p>
-            <p class="fiche-tome mb-0">Tome 1</p>
+                    <?php if ($perso['age_perso'] !== null): ?>
+                    <div>
+                        <p class="fiche-label">Âge</p>
+                        <p class="fiche-value"><?= htmlspecialchars($perso['age_perso'] ?? '') ?></p>
+                    </div>
+                    <?php endif ?>
+                </div>
+                        
+                <?php if ($perso['lien_perso'] !== null): ?>
+                    <div class="fiche-lien">
+                        <p class="fiche-label">Lien</p>
+                        <p class="fiche-value"><?= htmlspecialchars($perso['lien_perso'] ?? '') ?></p>
+                    </div>
+                <?php endif ?>   
+
+                <div class="fiche-bloc-tome">
+                    <p class="fiche-label">Apparaît dans</p>
+                    <p class="fiche-tome mb-0">Tome 1</p>
+                </div>
+            <?php if ($perso['citation_perso'] !== null): ?>
+            <blockquote class="fiche-citation">
+                <p class="mb-0"><?= htmlspecialchars($perso['citation_perso'] ?? '') ?></p>
+            </blockquote>
+            <?php endif ?>
         </div>
+
     </article>
 
-    <?php if ($perso['citation_perso'] !== null): ?>
-    <blockquote class="fiche-citation">
-        <p class="mb-0"><?= htmlspecialchars($perso['citation_perso'] ?? '') ?></p>
-    </blockquote>
-    <?php endif ?>
-
+        
 </section>
 <section class="fiche-bloc-presentation">
         <h2 class="title-presentation">Présentation</h2>
