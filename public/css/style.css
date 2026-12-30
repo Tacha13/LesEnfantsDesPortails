@@ -783,6 +783,146 @@ footer {
     display: inline-block;
 }
 
+/*FICHE PERSONNAGE*/
+
+.title-fiche::before, .title-fiche::after {
+    background-image: url(/images/SeparateurFondClair.svg);
+    content: '';
+    background-repeat: no-repeat;
+    background-size: contain;
+    color: var(--textFondClair);
+    width: 60px;
+    height: 12px;
+    margin: 0 26px;
+}
+.title-fiche {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    color: var(--textFondClair);
+}
+
+.fiche-personnage {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+
+}
+
+.fiche {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fiche-bloc {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.fiche img{
+    object-fit: cover;
+}
+
+.fiche-inner {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 40px;
+    width: 100%;
+}
+
+.fiche-label {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--textFondClair);
+}
+
+.fiche-value {
+    font-size: 17px;
+}
+
+.fiche-bloc-tome, .fiche-lien {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    padding: 10px 40px;
+}
+
+.fiche-tome {
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    background-color: var(--primary);
+    color: var(--secondary);
+    text-align: center;
+}
+
+.fiche-citation {
+    display: flex;
+    border: 1px solid var(--secondary);
+    border-left: 4px solid var(--secondary);
+    border-radius: 0 4px 4px 0;
+    background-color: var(--bg);
+    margin: 10px 10px;
+}
+
+.fiche-citation p{
+    font-size: 18px;
+    color: var(--primary);
+    font-style: italic;
+    padding: 8px;
+}
+
+.fiche-bloc-presentation {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--primary);
+    color: var(--secondary);
+}
+
+.title-presentation {
+    display: flex;
+    align-items: center;
+    font-size: 26px;
+    color: var(--secondary);
+    margin-top: 30px;
+}
+
+.title-presentation::before, .title-presentation::after {
+    background-image: url(/images/separateur.svg);
+    content: '';
+    background-repeat: no-repeat;
+    background-size: contain;
+    color: var(--textFondClair);
+    width: 60px;
+    height: 12px;
+    margin: 0 26px;
+}
+
+.fiche-presentation {
+    text-align: left;
+    color: var(--bg);
+    font-size: 17px;
+    padding: 30px;
+}
+
+.fiche-bloc-spoiler {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    padding: 10px 40px;
+}
+
+.fiche-spoiler {
+    background-color: var(--secondary);
+    color: var(--primary);
+    border: 1px solid var(--secondary);
+    border-radius: 15px;
+    text-align: center;
+    padding: 2px 5px;
+}
 
 /*MEDIA QUERY 768PX*/
 @media (min-width: 768px) {
@@ -843,6 +983,59 @@ footer {
 .liste-personnages {
     max-width: 800px;
 }
+
+/*FICHE PERSONNAGE*/
+
+.fiche {
+    display: flex;
+    flex-direction: row;
+    max-width: 1150px;
+    width: 100%;
+    justify-content: center;
+    margin: auto;
+    align-items: start;
+    margin-bottom: 40px;
+    padding: 0 20px;
+}
+
+.fiche-inner {
+    justify-content: start;
+    gap: 100px;
+}
+
+.fiche-citation {
+    margin: 30px 40px;
+    font-size: 20px;
+    padding: 40px;
+}
+
+.title-fiche {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.fiche img {
+    width: 360px;
+    height: 420px;
+}
+
+.fiche-value {
+    font-size: 20px;
+}
+
+.title-presentation {
+    display: flex;
+    justify-content: center;
+    font-size: 32px;
+}
+
+.fiche-presentation {
+    max-width: 800px;
+    margin: auto;
+    font-size: 20px;
+}
+
 }
 
 

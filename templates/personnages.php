@@ -24,11 +24,11 @@
 
     <div class="filter-personnages">
         <a href="#" class="actif">Tous</a>
-        <a href="#">Groupe immédiat</a>
-        <a href="#">Famille</a>
-        <a href="#">Secondaires</a>
-        <a href="#">Collaborateurs</a>
-        <a href="#">Réinitialiser</a>
+        <a href="#">La bande</a>
+        <a href="#">Les familles</a>
+        <a href="#">Les alliés</a>
+        <a href="#">Les antagonistes</a>
+        <a href="#">Les autres personnages</a>
     </div>
     <div class="form-perso">
         <!--action retirée du form pour contrôle W3C en attendant action="" -->
@@ -45,9 +45,13 @@
     <?php foreach ($persos as $perso): ?>
     <article class="personnages">
         <img src="/images/Clara.webp" alt="Portrait de <?= htmlspecialchars($perso['prenom_perso'] ?? '') ?>" width="132" height="160">
-        <h2 class="title-cardPerso"><?= htmlspecialchars($perso['nom_perso'] ?? '') ?></h2>
-        <p class="mb-0"><?= htmlspecialchars($perso['prenom_perso'] ?? '') ?></p>
-        <a href="#">Voir la fiche</a>
+        <h2 class="title-cardPerso"><?= htmlspecialchars($perso['prenom_perso'] ?? '') ?></h2>
+        
+        <?php if ($perso['nom_perso'] !== null): ?>
+            <p class="mb-0"><?= htmlspecialchars($perso['nom_perso'] ?? '') ?></p>
+        <?php endif ?>
+
+        <a href="/?page=fiche_personnage&id_perso=<?= htmlspecialchars($perso['id_perso'] ?? '')?>">Voir la fiche</a>
     </article>
     <?php endforeach ?>
 </section>

@@ -23,6 +23,7 @@ $page = $_GET['page'] ?? 'accueil'; //prends page dans l'adresse, et si elle n'e
 match ($page) {
     'accueil' => $accueilController->showAccueil(),
     'personnages' => $personnageController->showPersos(),
+    'fiche_personnage' => $personnageController->showDetailPerso(),
     default => $erreurController->pageIntrouvable()
 };
 
