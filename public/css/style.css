@@ -785,7 +785,7 @@ footer {
 
 /*FICHE PERSONNAGE*/
 
-.title-perso::before, .title-perso::after {
+.title-fiche::before, .title-fiche::after {
     background-image: url(/images/SeparateurFondClair.svg);
     content: '';
     background-repeat: no-repeat;
@@ -795,7 +795,7 @@ footer {
     height: 12px;
     margin: 0 26px;
 }
-.title-perso {
+.title-fiche {
     display: flex;
     align-items: center;
     font-size: 26px;
@@ -805,15 +805,17 @@ footer {
 .fiche-personnage {
     display: flex;
     flex-direction: column;
+    margin-top: 30px;
+
 }
 
-.perso {
+.fiche {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-.perso img{
+.fiche img{
     object-fit: cover;
 }
 
@@ -824,17 +826,17 @@ footer {
     padding: 10px 40px;
 }
 
-.perso-role, .perso-age, .perso-apparait {
+.fiche-label {
     font-size: 14px;
     font-weight: bold;
     color: var(--textFondClair);
 }
 
-.role-inner, .age-inner {
+.fiche-value {
     font-size: 17px;
 }
 
-.perso-tome {
+.fiche-bloc-tome {
     display: flex;
     flex-direction: column;
     align-self: flex-start;
@@ -842,7 +844,7 @@ footer {
     margin-left: 20px
 }
 
-.tome {
+.fiche-tome {
     border: 1px solid var(--primary);
     border-radius: 8px;
     background-color: var(--primary);
@@ -850,20 +852,68 @@ footer {
     text-align: center;
 }
 
-.perso-citation {
+.fiche-citation {
     display: flex;
     border: 1px solid var(--secondary);
-    border-left: 3px solid var(--secondary);
+    border-left: 4px solid var(--secondary);
     border-radius: 0 4px 4px 0;
     background-color: var(--bg);
     width: 345px;
     margin: 10px 20px;
 }
 
-.perso-citation p{
+.fiche-citation p{
     font-size: 18px;
     color: var(--primary);
     font-style: italic;
+}
+
+.fiche-bloc-presentation {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--primary);
+    color: var(--secondary);
+}
+
+.title-presentation {
+    display: flex;
+    align-items: center;
+    font-size: 26px;
+    color: var(--secondary);
+    margin-top: 30px;
+}
+
+.title-presentation::before, .title-presentation::after {
+    background-image: url(/images/separateur.svg);
+    content: '';
+    background-repeat: no-repeat;
+    background-size: contain;
+    color: var(--textFondClair);
+    width: 60px;
+    height: 12px;
+    margin: 0 26px;
+}
+
+.fiche-presentation {
+    text-align: center;
+    color: var(--bg);
+    font-size: 17px;
+}
+
+.fiche-bloc-spoiler {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    padding: 10px 40px;
+}
+
+.fiche-spoiler {
+    background-color: var(--secondary);
+    color: var(--primary);
+    border: 1px solid var(--secondary);
+    border-radius: 15px;
+    text-align: center;
+    padding: 2px 5px;
 }
 
 /*MEDIA QUERY 768PX*/

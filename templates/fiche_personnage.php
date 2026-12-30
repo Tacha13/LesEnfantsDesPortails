@@ -17,37 +17,39 @@
 
 <main>
 <section class="fiche-personnage">
-    <h1 class="title-perso"><?= htmlspecialchars($perso['prenom_perso'] ?? '') ?> <?= htmlspecialchars($perso['nom_perso'] ?? '') ?></h1>
+    <h1 class="title-fiche"><?= htmlspecialchars($perso['prenom_perso'] ?? '') ?> <?= htmlspecialchars($perso['nom_perso'] ?? '') ?></h1>
 
-    <article class="perso">
+    <article class="fiche">
         <img src="/images/Clara.webp" alt="Portrait de <?= htmlspecialchars($perso['prenom_perso'] ?? '') ?>" width="260" height="290">
         <div class="fiche-inner">
             <div>
-                <p class="perso-role">Rôle</p>
-                <p class="role-inner"><?= htmlspecialchars($perso['role_perso'] ?? '') ?></p>
+                <p class="fiche-label">Rôle</p>
+                <p class="fiche-value"><?= htmlspecialchars($perso['role_perso'] ?? '') ?></p>
             </div>
             <div>
-                <p class="perso-age">Âge</p>
-                <p class="age-inner"><?= htmlspecialchars($perso['age_perso'] ?? '') ?></p>
+                <p class="fiche-label">Âge</p>
+                <p class="fiche-value"><?= htmlspecialchars($perso['age_perso'] ?? '') ?></p>
             </div>
         </div>
-        <div class="perso-tome">
-            <p class="perso-apparait">Apparaît dans</p>
-            <p class="tome mb-0">Tome 1</p>
+        <div class="fiche-bloc-tome">
+            <p class="fiche-label">Apparaît dans</p>
+            <p class="fiche-tome mb-0">Tome 1</p>
         </div>
     </article>
 
-    <blockquote class="perso-citation">
+    <blockquote class="fiche-citation">
         <p class="mb-0"><?= htmlspecialchars($perso['citation_perso'] ?? '') ?></p>
     </blockquote>
     <div>
         <p>galerie à venir</p>
     </div>
 </section>
-<section>
-
-        <h2>Présentation</h2>
-        <p><?= htmlspecialchars($perso['presentation_perso'] ?? '') ?></p>
+<section class="fiche-bloc-presentation">
+        <h2 class="title-presentation">Présentation</h2>
+        <p class="fiche-presentation"><?= htmlspecialchars($perso['presentation_perso'] ?? '') ?></p>
+        <div class="fiche-bloc-spoiler">
+            <p class="fiche-spoiler">Sans spoiler</p>
+        </div>
 </section>
     
 
