@@ -14,6 +14,22 @@
 <main>
 
 <section>
+
+    <?php if (isset($_SESSION['erreurActif'])) { ?>
+        <div class="flashMessage erreurActif">
+        <p> <?=  htmlspecialchars($_SESSION['erreurActif']) ?> </p>
+        </div>
+        <?php unset($_SESSION['erreurActif']);
+        }?>
+
+    <?php if (isset($_SESSION['erreurCompte'])) { ?>
+        <div class="flashMessage erreurCompte">
+        <p> <?=  htmlspecialchars($_SESSION['erreurCompte']) ?> </p>
+        </div>
+        <?php unset($_SESSION['erreurCompte']);
+        }?>
+
+
     <div class="col connexion-form">
         <form action="/?page=connexion" method="POST">
             <div class="connexion-inner">

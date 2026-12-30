@@ -11,6 +11,7 @@ use Tacha\LesEnfantsDesPortails\Controller\PersonnageController;
 use Tacha\LesEnfantsDesPortails\Repository\PersonnageRepository;
 use Tacha\LesEnfantsDesPortails\Repository\CompteRepository;
 use Tacha\LesEnfantsDesPortails\Controller\ConnexionController;
+use Tacha\LesEnfantsDesPortails\Controller\AdminController;
 
 
 $dotenv = Dotenv\Dotenv::createImmutable(__DIR__ . '/..', ['.env.docker']);
@@ -23,6 +24,7 @@ $personnageController = new PersonnageController($personnageRepository);
 $erreurController = new ErreurController();
 $compteRepository = new CompteRepository($database);
 $connexionController = new ConnexionController($compteRepository);
+$adminController = new AdminController();
 
 
 $page = $_GET['page'] ?? 'accueil'; //prends page dans l'adresse, et si elle n'existe pas, prends 'accueil'
@@ -33,7 +35,7 @@ match ($page) {
     'fiche_personnage' => $personnageController->showDetailPerso(),
     'connexion' => ($_SERVER['REQUEST_METHOD'] === 'POST') ?
                     $connexionController->login() : $connexionController->showLogin(),
-
+    'admin' => $adminController->showDashBoard(),
     default => $erreurController->pageIntrouvable()
 };
 
