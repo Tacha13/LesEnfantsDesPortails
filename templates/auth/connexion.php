@@ -1,0 +1,48 @@
+<!--Contenu du head-->
+<?php
+    $title = "Connexion";
+    require __DIR__ . '/../partials/head.php';
+?>
+
+<body>
+<!--Contenu du header-->
+<?php
+    require __DIR__ . '/../partials/header.php';
+?>
+
+<main>
+
+<section>
+    <div class="col connexion-form">
+        <form action="" method="POST">
+            <div class="connexion-inner">
+                <legend class="legend-title">Connexion</legend>
+                <div>
+                <div>
+                    <label for="EmailInput">Email</label>
+                    <input id="EmailInput" name="email" type="email" required>
+                </div><br>
+                <div>
+                    <label for="PasswordInput">Mot de passe</label>
+                    <input id="PasswordInput" name="password" type="password" minlength="10" required>
+                </div>
+                <div class="forgotten-password">
+                    <a class="forgotten-password-link" href="/?page=password_forget">Mot de passe oublié ?</a>
+                </div>
+                <div class="bouton-valider">
+                    <button class="btn-valider" type="submit">Se connecter</button>
+                </div>
+            </div> 
+        </form>
+    </div>
+</section>
+    
+
+
+</main>
+<!--Contenu du footer-->
+<?php
+    require __DIR__ . '/../partials/footer.php';
+?>
+</body>
+</html>
