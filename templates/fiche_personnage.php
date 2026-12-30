@@ -5,7 +5,7 @@
 ?>
 <!--Contenu du head-->
 <?php
-    $title = "Personnage";
+    $title = htmlspecialchars($perso['prenom_perso'] ?? '') ;
     require __DIR__ . '/partials/head.php';
 ?>
 
@@ -54,9 +54,6 @@
     </blockquote>
     <?php endif ?>
 
-    <div>
-        <p></p>
-    </div>
 </section>
 <section class="fiche-bloc-presentation">
         <h2 class="title-presentation">Présentation</h2>
