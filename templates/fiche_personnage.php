@@ -26,22 +26,36 @@
                 <p class="fiche-label">Rôle</p>
                 <p class="fiche-value"><?= htmlspecialchars($perso['role_perso'] ?? '') ?></p>
             </div>
+
+            <?php if ($perso['age_perso'] !== null): ?>
             <div>
                 <p class="fiche-label">Âge</p>
                 <p class="fiche-value"><?= htmlspecialchars($perso['age_perso'] ?? '') ?></p>
             </div>
+        <?php endif ?>
         </div>
+                
+        <?php if ($perso['lien_perso'] !== null): ?>
+            <div class="fiche-lien">
+                <p class="fiche-label">Lien</p>
+                <p class="fiche-value"><?= htmlspecialchars($perso['lien_perso'] ?? '') ?></p>
+            </div>
+        <?php endif ?>   
+
         <div class="fiche-bloc-tome">
             <p class="fiche-label">Apparaît dans</p>
             <p class="fiche-tome mb-0">Tome 1</p>
         </div>
     </article>
 
+    <?php if ($perso['citation_perso'] !== null): ?>
     <blockquote class="fiche-citation">
         <p class="mb-0"><?= htmlspecialchars($perso['citation_perso'] ?? '') ?></p>
     </blockquote>
+    <?php endif ?>
+
     <div>
-        <p>galerie à venir</p>
+        <p></p>
     </div>
 </section>
 <section class="fiche-bloc-presentation">

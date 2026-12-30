@@ -29,7 +29,7 @@ private Database $database;
     public function findById(int $id) : ?array 
     {
         $pdo = $this->database->getConnection();
-        $stmt = $pdo->prepare("SELECT id_perso, nom_perso, prenom_perso, role_perso, age_perso, citation_perso, presentation_perso FROM personnage WHERE id_perso = :id;");
+        $stmt = $pdo->prepare("SELECT id_perso, nom_perso, prenom_perso, role_perso, age_perso, groupe_perso, lien_perso, citation_perso, presentation_perso FROM personnage WHERE id_perso = :id;");
 
         $stmt->execute(
             [

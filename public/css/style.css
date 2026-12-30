@@ -797,6 +797,7 @@ footer {
 }
 .title-fiche {
     display: flex;
+    justify-content: center;
     align-items: center;
     font-size: 26px;
     color: var(--textFondClair);
@@ -822,8 +823,9 @@ footer {
 .fiche-inner {
     display: flex;
     flex-direction: row;
-    gap: 180px;
+    justify-content: space-between;
     padding: 10px 40px;
+    width: 100%;
 }
 
 .fiche-label {
@@ -836,12 +838,11 @@ footer {
     font-size: 17px;
 }
 
-.fiche-bloc-tome {
+.fiche-bloc-tome, .fiche-lien {
     display: flex;
     flex-direction: column;
     align-self: flex-start;
     padding: 10px 40px;
-    margin-left: 20px
 }
 
 .fiche-tome {
@@ -859,13 +860,14 @@ footer {
     border-radius: 0 4px 4px 0;
     background-color: var(--bg);
     width: 345px;
-    margin: 10px 20px;
+    margin: 10px 10px;
 }
 
 .fiche-citation p{
     font-size: 18px;
     color: var(--primary);
     font-style: italic;
+    padding: 8px;
 }
 
 .fiche-bloc-presentation {
@@ -895,9 +897,10 @@ footer {
 }
 
 .fiche-presentation {
-    text-align: center;
+    text-align: left;
     color: var(--bg);
     font-size: 17px;
+    padding: 30px;
 }
 
 .fiche-bloc-spoiler {
