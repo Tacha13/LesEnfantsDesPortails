@@ -24,7 +24,7 @@ $personnageController = new PersonnageController($personnageRepository);
 $erreurController = new ErreurController();
 $compteRepository = new CompteRepository($database);
 $connexionController = new ConnexionController($compteRepository);
-$adminController = new AdminController();
+$adminController = new AdminController($personnageRepository);
 
 
 $page = $_GET['page'] ?? 'accueil'; //prends page dans l'adresse, et si elle n'existe pas, prends 'accueil'
@@ -37,6 +37,7 @@ match ($page) {
                     $connexionController->login() : $connexionController->showLogin(),
     'admin' => $adminController->showDashBoard(),
     'deconnexion' => $connexionController->logout(),
+    'liste_personnages' => $adminController->showListPersonnages(),
     default => $erreurController->pageIntrouvable()
 };
 
