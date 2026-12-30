@@ -36,6 +36,7 @@ match ($page) {
     'connexion' => ($_SERVER['REQUEST_METHOD'] === 'POST') ?
                     $connexionController->login() : $connexionController->showLogin(),
     'admin' => $adminController->showDashBoard(),
+    'deconnexion' => $connexionController->logout(),
     default => $erreurController->pageIntrouvable()
 };
 

@@ -13,6 +13,10 @@
 
 <main>
 <h1 class="titleAdmin">Page administrateur</h1>
+
+<p>Bonjour <?=htmlspecialchars($_SESSION['user_prenom'] ?? '')?></p>
+
+<a href="/?page=deconnexion">Déconnexion</a>
     
 
 

@@ -57,4 +57,13 @@ class ConnexionController
             exit;
         }
     }
+
+    
+//Fonction qui vide les infos de $_SESSION et la détruit pour déconnexion et renvoie sur la page de connexion
+    public function logout(): void {
+        $_SESSION = [];
+        session_destroy();
+        header('location:/?page=connexion');
+        exit;
+    }
 }
