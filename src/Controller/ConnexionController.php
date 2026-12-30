@@ -14,7 +14,7 @@ class ConnexionController
         $this->compteRepository = $compteRepository;
     }
 
-    //Fonction qui renvoie à la page d'accueil
+    //Fonction qui renvoie à la page de connexion
     public function showLogin(): void 
     {
         require __DIR__ . '/../../templates/auth/connexion.php';
@@ -23,8 +23,8 @@ class ConnexionController
 //Fonction qui récupère les informations de connexion saisies, contrôle sur le mail si null ou pas, si le mot de passe hashé correspond au mot de passe saisi avec verify et si le compte est actif ou non et redirection selon le rôle du compte
     public function login(): void
     {
-        $email = $_POST['email'];
-        $password = $_POST['password'];
+        $email = $_POST['email'] ?? '';
+        $password = $_POST['password'] ?? '';
         $resultMail = $this->compteRepository->findByEmail($email);
 
         if ($resultMail !== null) {
