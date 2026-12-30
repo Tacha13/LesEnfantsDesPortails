@@ -42,4 +42,18 @@ private Database $database;
         
     }
 
+    //UPDATE qui permet de mettre à jour les informations du personnage suite à modification par l'admin
+    public function updatePerso(int $idPerso, string $prenomPerso): void
+    {
+        $pdo = $this->database->getConnection();
+        $stmt = $pdo->prepare("UPDATE personnage SET prenom_perso = :prenomPerso WHERE id_perso = :idPerso");
+
+            $stmt->execute(
+            [
+            ':prenomPerso' => $prenomPerso,
+            ':idPerso' => $idPerso
+        ]
+        ); 
+    }
+
 }

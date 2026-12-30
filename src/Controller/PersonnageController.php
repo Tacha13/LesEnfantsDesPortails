@@ -70,7 +70,13 @@ class PersonnageController {
 
     public function updatePerso(): void 
     {
-        
+        $prenom_perso = ($_POST['prenom_perso'] ?? '');
+        $idPerso = (int)$_GET['id_perso'];
+
+        $this->personnageRepository->updatePerso($idPerso, $prenom_perso);
+
+        header('location:/?page=liste_personnages');
+            exit;
     }
 
 }
