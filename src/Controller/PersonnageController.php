@@ -40,4 +40,55 @@ class PersonnageController {
         }
         
     }
+
+    //Fonction qui renvoie à la liste des personnages
+    public function showListPersonnages(): void 
+    {
+        $listPersonnages = $this->personnageRepository->findAllPerso();
+
+        require __DIR__ . '/../../templates/admin/liste_personnages.php';
+    }
+
+        //Fonction qui récupère les infos d'un personnage avec findById et renvoie à la page de modification du personnage  
+    public function showUpdatePerso(): void 
+    {
+        if (isset($_GET['id_perso'])) {
+            $perso = $this->personnageRepository->findById((int)$_GET['id_perso']);
+                if ($perso === null) {
+                    $erreurId = new ErreurController();
+                    $erreurId->pageIntrouvable();
+                }else {
+            require __DIR__ . '/../../templates/admin/personnage_update.php';
+                }
+
+        } else {
+            header('location:/?page=admin');
+            exit;
+        }
+        
+    }
+
+    public function updatePerso(): void 
+    {
+        $prenom_perso = ($_POST['prenom_perso'] ?? '');
+        $nom_perso = ($_POST['nom_perso'] ?? '');
+        $role_perso = ($_POST['role_perso'] ?? '');
+        $lien_perso = (($_POST['lien_perso'] ?? '') === '') ? 
+                     null : ($_POST['lien_perso'] ?? '');
+        $age_perso = (($_POST['age_perso'] ?? '') === '') ? 
+                     null : (int)($_POST['age_perso'] ?? '');
+        $citation_perso = (($_POST['citation_perso'] ?? '') === '') ? 
+                     null : ($_POST['citation_perso'] ?? '');
+        $presentation_perso = ($_POST['presentation_perso'] ?? '');
+        $groupe_perso = (($_POST['groupe_perso'] ?? '') === '') ? 
+                     null : ($_POST['groupe_perso'] ?? '');
+
+        $idPerso = (int)$_GET['id_perso'];
+
+        $this->personnageRepository->updatePerso($idPerso, $prenom_perso, $nom_perso, $role_perso, $lien_perso, $age_perso, $citation_perso, $presentation_perso, $groupe_perso);
+
+        header('location:/?page=liste_personnages');
+            exit;
+    }
+
 }

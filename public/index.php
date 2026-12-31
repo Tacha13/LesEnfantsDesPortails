@@ -29,6 +29,12 @@ $adminController = new AdminController();
 
 $page = $_GET['page'] ?? 'accueil'; //prends page dans l'adresse, et si elle n'existe pas, prends 'accueil'
 
+$pagesAdmin = ['admin', 'liste_personnages', 'perso_update'];
+
+if (in_array($page,$pagesAdmin)) {
+    $adminController->checkAdmin();
+}
+
 match ($page) {
     'accueil' => $accueilController->showAccueil(),
     'personnages' => $personnageController->showPersos(),
@@ -37,6 +43,9 @@ match ($page) {
                     $connexionController->login() : $connexionController->showLogin(),
     'admin' => $adminController->showDashBoard(),
     'deconnexion' => $connexionController->logout(),
+    'liste_personnages' => $personnageController->showListPersonnages(),
+    'perso_update' => ($_SERVER['REQUEST_METHOD'] === 'POST') ?
+                    $personnageController->updatePerso() : $personnageController->showUpdatePerso(),
     default => $erreurController->pageIntrouvable()
 };
 
