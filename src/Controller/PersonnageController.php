@@ -73,10 +73,12 @@ class PersonnageController {
         $prenom_perso = ($_POST['prenom_perso'] ?? '');
         $nom_perso = ($_POST['nom_perso'] ?? '');
         $role_perso = ($_POST['role_perso'] ?? '');
-        $lien_perso = ($_POST['lien_perso'] ?? '');
+        $lien_perso = (($_POST['lien_perso'] ?? '') === '') ? 
+                     null : ($_POST['lien_perso'] ?? '');
         $age_perso = (($_POST['age_perso'] ?? '') === '') ? 
                      null : (int)($_POST['age_perso'] ?? '');
-        $citation_perso = ($_POST['citation_perso'] ?? '');
+        $citation_perso = (($_POST['citation_perso'] ?? '') === '') ? 
+                     null : ($_POST['citation_perso'] ?? '');
         $presentation_perso = ($_POST['presentation_perso'] ?? '');
         $groupe_perso = (($_POST['groupe_perso'] ?? '') === '') ? 
                      null : ($_POST['groupe_perso'] ?? '');

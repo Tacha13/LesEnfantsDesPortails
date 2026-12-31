@@ -43,7 +43,7 @@ private Database $database;
     }
 
     //UPDATE qui permet de mettre à jour les informations du personnage suite à modification par l'admin
-    public function updatePerso(int $idPerso, string $prenomPerso, string $nomPerso, string $rolePerso, string $lienPerso, ?int $agePerso, string $citationPerso, string $presentationPerso, ?string $groupePerso): void
+    public function updatePerso(int $idPerso, string $prenomPerso, string $nomPerso, string $rolePerso, ?string $lienPerso, ?int $agePerso, ?string $citationPerso, string $presentationPerso, ?string $groupePerso): void
     {
         $pdo = $this->database->getConnection();
         $stmt = $pdo->prepare("UPDATE personnage SET prenom_perso = :prenomPerso, nom_perso = :nomPerso, role_perso = :rolePerso, lien_perso = :lienPerso, age_perso = :agePerso, citation_perso = :citationPerso, presentation_perso = :presentationPerso, groupe_perso = :groupePerso WHERE id_perso = :idPerso");

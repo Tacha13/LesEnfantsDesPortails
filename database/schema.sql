@@ -28,7 +28,7 @@ CREATE TABLE IF NOT EXISTS personnage
 id_perso INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
 nom_perso VARCHAR (250),
 prenom_perso VARCHAR (250) NOT NULL,
-role_perso VARCHAR (250) NOT NULL,
+role_perso VARCHAR (250),
 age_perso INTEGER,
 groupe_perso ENUM('La bande', 'Les familles', 'Les alliés', 'Les antagonistes', 'Les autres personnages'),
 lien_perso VARCHAR (150),
