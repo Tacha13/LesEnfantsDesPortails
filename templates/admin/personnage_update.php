@@ -79,7 +79,7 @@
                 
             <blockquote class="fiche-citation perso-form">
                 <label for="citationPerso" class="fiche-label">Citation</label>
-                <textarea class="perso-textarea" rows="4" name="citation_perso" id="citationPerso" maxlength="50"><?= htmlspecialchars($perso['citation_perso'] ?? '') ?></textarea>
+                <textarea class="perso-textarea" rows="4" name="citation_perso" id="citationPerso" maxlength="250"><?= htmlspecialchars($perso['citation_perso'] ?? '') ?></textarea>
             </blockquote>
         </div>
 
