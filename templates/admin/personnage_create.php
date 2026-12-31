@@ -34,7 +34,7 @@
                     </div>
                     <div>
                         <label for="firstnamePerso" class="fiche-label">Prénom</label>
-                        <input type="text" id="firstnamePerso" name="prenom_perso" maxlength="250" value="">
+                        <input type="text" id="firstnamePerso" name="prenom_perso" maxlength="250" value="" required>
                     </div>
                     <div>
                         <label for="rolePerso" class="fiche-label">Rôle</label>
