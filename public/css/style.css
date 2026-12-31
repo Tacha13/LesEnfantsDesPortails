@@ -42,6 +42,21 @@ p, a {
     font-family: lato, sans-serif;
 }
 
+/*REGLES TABLEAUX*/
+
+.table-admin {
+    --bs-table-bg: #F5EEDC;
+    --bs-table-striped-bg: #EFE4CB;
+    --bs-table-striped-color: #2B2118;
+    --bs-table-hover-bg: #F0D9A8;
+    --bs-table-color: #2B2118;
+}
+
+.table-admin thead {
+    --bs-table-bg: #1F2A44;
+    --bs-table-color: #E0B871;
+}
+
 
 /*NAVBAR*/
 
@@ -300,7 +315,7 @@ footer {
     margin-bottom: 40px;
 }
 
-.decouvrir-link{
+.decouvrir-link {
     text-decoration: none;
     font-size: 1rem;
     color: var(--secondary);
@@ -924,17 +939,81 @@ footer {
     padding: 2px 5px;
 }
 
+/*ADMIN LISTE PERSONNAGES*/
+
+.titleListPerso, .titleUpdatePerso {
+    padding-top: 40px;
+    color: var(--textFondClair);
+}
+
+.table-perso {
+    padding: 5px 20px;
+}
+
+.admin-action-perso {
+    text-decoration: none;
+    color: var(--lienFondClair);
+}
+
+.return-admin {
+    display: flex;
+    justify-content: center;
+}
+
+.returnAdmin {
+    text-decoration: none;
+    font-size: 1rem;
+    color: var(--secondary);
+    border: 1px solid var(--secondary);
+    border-radius: 8px;
+    background: var(--primary);
+    padding: 10px 14px;
+    display: inline-block;
+    margin: 20px 0;
+}
+
+.save {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.save button {
+    margin-bottom: 10px;
+    background-color: var(--secondary);
+    border: 1px solid var(--primary);
+    border-radius: 4px;
+    color: var(--primary);
+    padding: 5px 10px;
+}
+
 /*UPDATE FICHE PERSONNAGE*/
 
 .perso-form {
     flex-wrap: wrap;
 }
 
+.perso-form input, .perso-form textarea, .perso-form select, .fiche-bloc-presentation textarea {
+    border: 1px solid #E0B871;
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin: 8px auto;
+}
+
+.perso-form label {
+    display: block;
+}
+
 .perso-textarea {
-    width: 100%;
+    width: 95%;
     max-width: 800px;
     margin: auto;
 }
+
+.fiche-citation.perso-form {
+    padding: 10px;
+}
+
 
 /*MEDIA QUERY 768PX*/
 @media (min-width: 768px) {
@@ -1012,7 +1091,7 @@ footer {
 
 .fiche-inner {
     justify-content: start;
-    gap: 100px;
+    gap: 45px;
 }
 
 .fiche-citation {

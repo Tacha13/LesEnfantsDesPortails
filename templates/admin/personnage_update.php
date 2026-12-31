@@ -44,7 +44,7 @@
                         <input type="text" id="lienPerso" name="lien_perso" maxlength="250" value="<?= htmlspecialchars($perso['lien_perso'] ?? '') ?>">
                     </div>
                     <div>
-                        <label for="agePerso" class="fiche-label">Age</label>
+                        <label for="agePerso" class="fiche-label">Âge</label>
                         <input type="number" min="1" id="agePerso" name="age_perso" value="<?= htmlspecialchars($perso['age_perso'] ?? '') ?>">
                     </div>
                     <div>
@@ -97,11 +97,15 @@
         </div>
 </section>
 
-<a href="/?page=liste_personnages">Retour à la liste de spersonnages</a>
- 
-<div>
+
+<div class="save">
     <button>Enregistrer</button>
 </div>
+
+<div class="return-admin">
+    <a class="returnAdmin" href="/?page=liste_personnages">Retour à la liste des personnages</a>
+</div>
+ 
 
 </form>
 </main>
