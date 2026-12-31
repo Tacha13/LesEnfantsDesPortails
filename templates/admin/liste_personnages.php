@@ -19,6 +19,10 @@
 <main>
 <h1 class="titleListPerso">Administration des personnages</h1>
 
+<div class="return-admin">
+    <a class="returnAdmin" href="/?page=personnage_create">Créer un personnage</a>
+</div>
+
 <section>
 
     <div class=" table-responsive table-stat table-perso">

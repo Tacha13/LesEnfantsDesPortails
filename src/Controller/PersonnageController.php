@@ -91,4 +91,31 @@ class PersonnageController {
             exit;
     }
 
+    //Fonction qui renvoie à la page de création d'un personnage   
+    public function showPersoCreate(): void 
+    {
+        require __DIR__ . '/../../templates/admin/personnage_create.php';
+    }
+
+    //Fonction qui récupère le personnage créé dans le formulaire pour traitement dans la fonction create des personnages et redirige vers la liste des personnages
+    public function createPersonnage(): void
+    {
+        $nomPerso = ($_POST['nom_perso'] ?? '');
+        $prenomPerso = ($_POST['prenom_perso'] ?? '');
+        $rolePerso = ($_POST['role_perso'] ?? '');
+        $agePerso = (($_POST['age_perso'] ?? '') === '') ? 
+                     null : (int)($_POST['age_perso'] ?? '');
+        $groupePerso = (($_POST['groupe_perso'] ?? '') === '') ? 
+                     null : ($_POST['groupe_perso'] ?? '');
+        $lienPerso = (($_POST['lien_perso'] ?? '') === '') ? 
+                     null : ($_POST['lien_perso'] ?? '');
+        $citationPerso = (($_POST['citation_perso'] ?? '') === '') ? 
+                     null : ($_POST['citation_perso'] ?? '');
+        $presentationPerso = ($_POST['presentation_perso'] ?? '');
+
+
+        $this->personnageRepository->createPerso($nomPerso, $prenomPerso, $rolePerso, $agePerso, $groupePerso, $lienPerso, $citationPerso, $presentationPerso);
+        header('location:/?page=liste_personnages');
+        exit;
+    }
 }

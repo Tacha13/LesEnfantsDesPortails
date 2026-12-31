@@ -65,4 +65,25 @@ private Database $database;
         ); 
     }
 
+    //INSERT dans la table personnage des infos renseignées dans le formulaire
+    public function createPerso(string $nomPerso, string $prenomPerso, string $rolePerso, ?int $agePerso, ?string $groupePerso, ?string $lienPerso, ?string $citationPerso, string $presentationPerso): void
+    {
+        $pdo = $this->database->getConnection();
+        $stmt = $pdo->prepare("INSERT INTO personnage (nom_perso, prenom_perso, role_perso, age_perso, groupe_perso, lien_perso, citation_perso, presentation_perso) VALUES (:nomPerso, :prenomPerso, :rolePerso, :agePerso, :groupePerso, :lienPerso, :citationPerso, :presentationPerso);
+        ");
+
+        $stmt->execute(
+            [
+            ':nomPerso' => $nomPerso,
+            ':prenomPerso' => $prenomPerso,
+            ':rolePerso' => $rolePerso,
+            ':agePerso' => $agePerso,
+            ':groupePerso' => $groupePerso,
+            ':lienPerso' => $lienPerso,
+            ':citationPerso' => $citationPerso,
+            ':presentationPerso' => $presentationPerso,
+        ]
+        );
+    }
+
 }
