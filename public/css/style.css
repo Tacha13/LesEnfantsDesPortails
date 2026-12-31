@@ -941,7 +941,7 @@ footer {
 
 /*ADMIN LISTE PERSONNAGES*/
 
-.titleListPerso, .titleUpdatePerso {
+.titleListPerso, .titleUpdatePerso, .titleCreationPerso {
     padding-top: 40px;
     color: var(--textFondClair);
 }
@@ -986,6 +986,9 @@ footer {
     color: var(--primary);
     padding: 5px 10px;
 }
+
+/*ADMIN CREATION PERSONNAGE*/
+
 
 /*UPDATE FICHE PERSONNAGE*/
 

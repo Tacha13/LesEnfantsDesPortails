@@ -33,11 +33,11 @@
                     </div>
                     <div>
                         <label for="firstnamePerso" class="fiche-label">Prénom</label>
-                        <input type="text" id="firstnamePerso" name="prenom_perso" maxlength="250" value="<?= htmlspecialchars($perso['prenom_perso'] ?? '') ?>">
+                        <input type="text" id="firstnamePerso" name="prenom_perso" maxlength="250" value="<?= htmlspecialchars($perso['prenom_perso'] ?? '') ?>" required>
                     </div>
                     <div>
                         <label for="rolePerso" class="fiche-label">Rôle</label>
-                        <input type="text" id="rolePerso" name="role_perso" maxlength="250" value="<?= htmlspecialchars($perso['role_perso'] ?? '') ?>">
+                        <input type="text" id="rolePerso" name="role_perso" maxlength="250" value="<?= htmlspecialchars($perso['role_perso'] ?? '') ?>" required>
                     </div>
                     <div>
                         <label for="lienPerso" class="fiche-label">Lien</label>

@@ -66,7 +66,9 @@
         </div>
 </section>
     
-
+<div class="return-admin">
+    <a class="returnAdmin" href="/?page=personnages">Retour à la liste des personnages</a>
+</div>
 
 </main>
 <!--Contenu du footer-->
