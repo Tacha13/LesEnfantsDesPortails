@@ -924,6 +924,18 @@ footer {
     padding: 2px 5px;
 }
 
+/*UPDATE FICHE PERSONNAGE*/
+
+.perso-form {
+    flex-wrap: wrap;
+}
+
+.perso-textarea {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+}
+
 /*MEDIA QUERY 768PX*/
 @media (min-width: 768px) {
 

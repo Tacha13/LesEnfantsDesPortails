@@ -71,9 +71,19 @@ class PersonnageController {
     public function updatePerso(): void 
     {
         $prenom_perso = ($_POST['prenom_perso'] ?? '');
+        $nom_perso = ($_POST['nom_perso'] ?? '');
+        $role_perso = ($_POST['role_perso'] ?? '');
+        $lien_perso = ($_POST['lien_perso'] ?? '');
+        $age_perso = (($_POST['age_perso'] ?? '') === '') ? 
+                     null : (int)($_POST['age_perso'] ?? '');
+        $citation_perso = ($_POST['citation_perso'] ?? '');
+        $presentation_perso = ($_POST['presentation_perso'] ?? '');
+        $groupe_perso = (($_POST['groupe_perso'] ?? '') === '') ? 
+                     null : ($_POST['groupe_perso'] ?? '');
+
         $idPerso = (int)$_GET['id_perso'];
 
-        $this->personnageRepository->updatePerso($idPerso, $prenom_perso);
+        $this->personnageRepository->updatePerso($idPerso, $prenom_perso, $nom_perso, $role_perso, $lien_perso, $age_perso, $citation_perso, $presentation_perso, $groupe_perso);
 
         header('location:/?page=liste_personnages');
             exit;
